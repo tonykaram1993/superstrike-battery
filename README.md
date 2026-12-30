@@ -3,6 +3,10 @@
 Shows the battery percentage of a Logitech PRO X2 SUPERSTRIKE mouse in the macOS menu bar,
 without Logitech's software.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/menu-dark.png"><img src="docs/menu-light.png" alt="The menu bar item at 82% with its menu open" width="340"></picture>
+
+<sub>Illustration with sample values.</sub>
+
 It only reads from the mouse and never changes its settings. It needs no macOS permissions.
 
 ## Install
@@ -18,12 +22,12 @@ To have it run when you log in, turn on **Start at Login** in its menu.
 
 ## What it shows
 
-| Menu bar | Meaning |
-| --- | --- |
-| Mouse and percentage | On battery, or fully charged |
-| Bolt and percentage | Charging |
-| Red | 15% or less |
-| Dash | No reading yet: the mouse is asleep, off or not connected |
+| | Menu bar | Meaning |
+| --- | --- | --- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/battery-dark.png"><img src="docs/battery-light.png" alt="Mouse, 82%" height="24"></picture> | Mouse and percentage | On battery, or fully charged |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/charging-dark.png"><img src="docs/charging-light.png" alt="Bolt, 46%" height="24"></picture> | Bolt and percentage | Charging |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/low-dark.png"><img src="docs/low-light.png" alt="Red mouse, 12%" height="24"></picture> | Red | 15% or less |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/no-reading-dark.png"><img src="docs/no-reading-light.png" alt="Mouse, dash" height="24"></picture> | Dash | No reading yet: the mouse is asleep, off or not connected |
 
 While the mouse sleeps, the last reading stays. The menu shows when it was taken.
 
