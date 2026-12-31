@@ -4,6 +4,8 @@
 <dict>
     <key>CFBundleExecutable</key>
     <string>superstrike-battery</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
     <string>com.tk.superstrike-battery</string>
     <key>CFBundleName</key>
