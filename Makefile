@@ -1,5 +1,5 @@
 APP = Superstrike Battery.app
-APPDIR ?= $(HOME)/Applications
+APPDIR ?= /Applications
 BIN = superstrike-battery
 
 .PHONY: build icon install uninstall clean
